@@ -17,7 +17,7 @@ I'm a 2026 B.Tech Computer Science & Engineering graduate building reliable AI a
 | [Brand Guardian AI](https://github.com/Muheet-Mehraj/Brand-Guardain-AI) | Azure-based multimodal compliance auditor using LangGraph, video transcription/OCR and retrieval-augmented generation. | Typed audit reports, Azure AI Search, observability and a documented end-to-end pipeline. [Demo video](https://www.loom.com/share/82143d4ffb42488986fbbfdfc6356827) |
 | [Network Security](https://github.com/Muheet-Mehraj/Network-Security) | Explainable phishing URL detection with FastAPI, MLflow, SHAP, Docker and CI/CD. | Held-out domain evaluation: F1 = 0.865. [Live checker](https://muheet-mehraj-network-security.static.hf.space/index.html) |
 
-## Open-source contributions
+## Recent work & open-source contributions
 
 - [DevTrack PR #5460](https://github.com/Priyanshu-byte-coder/devtrack/pull/5460): proposed a cache reliability fix for combined weekly summaries, retaining valid partial results while preventing failed account loads from being cached. Added regression coverage for recovery and missing data.
 - [Scout](https://github.com/Muheet-Mehraj/scout-company-intelligence): evidence-backed company intelligence pipeline using Python, Flask, PostgreSQL, Gemini, Google Sheets and GitHub Actions, with idempotent refreshes.

@@ -6,6 +6,8 @@ I'm a 2026 B.Tech Computer Science & Engineering graduate building reliable AI a
 
 **Open to entry-level AI/ML, GenAI/LLM, backend and cloud engineering opportunities.**
 
+[**Portfolio website**](https://muheet-mehraj.springyart512.chatgpt.site)
+
 ## Featured projects
 
 | Project | What I built | Engineering evidence |

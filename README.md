@@ -1,4 +1,4 @@
-# Hi, I'm Muheet Mehraj 👋
+# Hi, I'm Muheet Mehraj 
 
 **AI/ML · Agentic AI · Backend Engineering · Cloud & DevOps**
 
